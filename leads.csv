@@ -1,0 +1,301 @@
+external_id,first_name,last_name,email,phone,postal_code,market,source,submitted_at,budget_min,budget_max,notes
+web-1001,Avery,Stone,Avery.Stone@example.com,(303) 555-0148,80202,Denver,Website,2026-05-18T09:14:00Z,450000,650000,Looking near downtown
+web-1002,avery,stone,avery.stone@EXAMPLE.com,303-555-0148,80202,Denver,Paid Search,2026-05-18T09:22:00Z,450000,650000,Duplicate web form submitted minutes later
+partner-8831,Morgan,Lee,morgan.lee@example.net,+1 512 555 0199,78701,Austin,Partner API,2026-05-18T10:03:00Z,350000,500000,Prefers text messages
+csv-402,Riley,Patel,riley.patel@example.org,512.555.0199,78701,Austin,CSV Upload,2026-05-18T10:11:00Z,360000,510000,Same phone as Morgan but different name
+web-1005,Jordan,Kim,jordan.kim@example.com,555-0198,94107,San Francisco,Website,2026-05-18T11:45:00Z,900000,1200000,Needs fast follow-up
+web-1006,Jordan,Kim,,+1 (415) 555-0198,94107,San Francisco,Referral,2026-05-18T12:01:00Z,900000,1200000,Missing email but likely same person by name and postal code
+partner-8835,Taylor,Nguyen,taylor.nguyen@example.com,2065550177,98101,Seattle,Partner API,2026-05-18T12:30:00Z,700000,950000,
+web-1008,Sam,Rivera,sam.rivera@example.com,not-a-phone,10001,New York,Website,2026-05-18T13:05:00Z,800000,1000000,Phone value is invalid
+csv-407,Casey,Brooks,casey.brooks@example.com,646-555-0112,,New York,CSV Upload,2026-05-18T13:27:00Z,750000,950000,Missing postal code
+web-1010,Jamie,Chen,jamie.chen@example.com,+1 213 555 0166,90012,Los Angeles,Website,2026-05-18T14:02:00Z,650000,850000,Interested in condos
+partner-8840,Jamie,Chen,jamie.alt@example.com,2135550166,90012,Los Angeles,Partner API,2026-05-18T14:06:00Z,650000,850000,Same phone and postal code as Jamie
+web-1012,Drew,Garcia,drew.garcia@example.com,(602) 555-0151,85004,Phoenix,Website,2026-05-18T15:18:00Z,400000,550000,First-time buyer
+web-2013,Rowan,Flores,Rowan.Flores.13@MAIL.EXAMPLE,+1 602 555 1358,85004,Phoenix,Website,2026-05-19T09:07:00Z,400000,700000,
+ref-2014,Emerson,Johnson,emerson.johnson.14@mail.example,2145551269,75201,Dallas,Referral,2026-05-19T09:14:00Z,400000,575000,Asked for evening follow-up
+partner-2015,Rowan,Flores,rowan.flores.15@example.org,+1 602 555 1358,85004,Phoenix,Partner API,2026-05-19T09:21:00Z,400000,700000,Duplicate phone with alternate email
+open-2016,Alex,Miller,alex.miller.16@example.net,704-555-1742,28202,Charlotte,Open House,2026-05-19T09:28:00Z,325000,600000,Asked for evening follow-up
+partner-2017,Sawyer,Evans, sawyer.evans.17@example.org ,(503) 555-1668,97205,Portland,Partner API,2026-05-19T09:35:00Z,625000,850000,Needs fast follow-up
+paid-2018,Skyler,Turner,skyler.turner.18@mail.example,4155551614,94107,San Francisco,Paid Search,2026-05-19T09:42:00Z,1200000,1475000,Wants school district details
+paid-2019,Finley,Flores,finley.flores.19@mail.example,6465551054, 10001 ,New York,Paid Search,2026-05-19T09:49:00Z,800000,1075000,Looking near downtown
+csv-2020,Alex,Miller,ALEX.MILLER.16@EXAMPLE.NET,(704) 555-1742,28202,Charlotte,CSV Upload,2026-05-19T09:56:00Z,325000,600000,Duplicate email with alternate phone formatting
+web-2021,Alex,Adams,alex.adams.21@example.net,702-555-1597,89101,Las Vegas,Website,2026-05-19T10:03:00Z,400000,675000,Prefers text messages
+paid-2022,Emerson,Johnson,,2145551269,75201,Dallas,Paid Search,2026-05-19T10:10:00Z,400000,575000,"Same name and postal code, missing email"
+web-2023,Hayden,Singh,hayden.singh.23@example.org,+1 (503) 555-1682,97205,Portland,Website,2026-05-19T10:17:00Z,600000,750000,Prefers text messages
+web-2024,Noah,Flores,noah.flores.24@example.org,+1 (213) 555-1357,90012,Los Angeles,Website,2026-05-19T10:24:00Z,950000,1200000,Relocating within 90 days
+paid-2025,Rowan,Johnson,rowan.johnson.25@mail.example,(602) 555-1175,85004,Phoenix,Paid Search,2026-05-19T10:31:00Z,375000,500000,Interested in condos
+csv-2026,Sawyer,Diaz,Sawyer.Diaz.26@EXAMPLE.NET,2145551071,75201,Dallas,CSV Upload,2026-05-19T10:38:00Z,525000,750000,Asked for evening follow-up
+ref-2027,Cameron,Nelson,cameron.nelson.27@example.net,415.555.1626,94107,San Francisco,Referral,2026-05-19T10:45:00Z,1375000,1600000,Prefers text messages
+csv-2028,Hayden,Nelson,hayden.nelson.28@example.org,6155551468,37203,Nashville,CSV Upload,2026-05-19T10:52:00Z,400000,575000,Looking near downtown
+web-2029,Tatum,Grant,tatum.grant.29@example.org,,94107,San Francisco,Website,2026-05-19T10:59:00Z,1350000,1575000,
+paid-2030,Noah,Flores,NOAH.FLORES.24@EXAMPLE.ORG,213-555-1357,90012,Los Angeles,Paid Search,2026-05-19T11:06:00Z,950000,1200000,Duplicate email with alternate phone formatting
+csv-2031,skyler,evans,skyler.evans.31@example.net,+1 (305) 555-1153,33130,Miami,CSV Upload,2026-05-19T11:13:00Z,600000,875000,Relocating within 90 days
+partner-2032,Rowan,Diaz,rowan.diaz.32@mail.example,303-555-1944,80202,Denver,Partner API,2026-05-19T11:20:00Z,475000,775000,Prefers text messages
+paid-2033,Kai,Hayes,kai.hayes.33@example.org,213.555.1988,90012,Los Angeles,Paid Search,2026-05-19T11:27:00Z,875000,1100000,
+ref-2034,Tatum,Singh, tatum.singh.34@mail.example ,602-555-1290,85004,Phoenix,Referral,2026-05-19T11:34:00Z,425000,725000,Prefers text messages
+ref-2035,Alex,Miller,alex.miller.35@example.com,646.555.1261,10001,New York,Referral,2026-05-19T11:41:00Z,875000,1100000,Prefers text messages
+partner-2036,Rowan,Hayes,rowan.hayes.36@example.com,7025551437,89101,Las Vegas,Partner API,2026-05-19T11:48:00Z,475000,650000,Relocating within 90 days
+web-2037,Hayden,Price,,+1 (615) 555-1549,37203,Nashville,Website,2026-05-19T11:55:00Z,500000,775000,Needs fast follow-up
+csv-2038,Quinn,Flores,quinn.flores.38@example.com,512-555-1383, 78701 ,Austin,CSV Upload,2026-05-19T12:02:00Z,525000,850000,
+open-2039,Sawyer,Grant,Sawyer.Grant.39@EXAMPLE.NET,+1 312 555 1181,60601,Chicago,Open House,2026-05-19T12:09:00Z,725000,900000,
+csv-2040,Rowan,Johnson,ROWAN.JOHNSON.25@MAIL.EXAMPLE,+1 602 555 1175,85004,Phoenix,CSV Upload,2026-05-19T12:16:00Z,375000,500000,Duplicate email with alternate phone formatting
+paid-2041,Finley,Evans,finley.evans.41@example.org,not-a-phone,94107,San Francisco,Paid Search,2026-05-19T12:23:00Z,1050000,1200000,Prefers text messages
+open-2042,Marley,Diaz,marley.diaz.42@example.com,+1 (214) 555-1075,75201,Dallas,Open House,2026-05-19T12:30:00Z,475000,800000,Wants school district details
+csv-2043,Noah,Adams,noah.adams.43@mail.example,+1 (602) 555-1452,,Phoenix,CSV Upload,2026-05-19T12:37:00Z,400000,625000,Needs fast follow-up
+csv-2044,Hayden,Price,,+1 (615) 555-1549,37203,Nashville,CSV Upload,2026-05-19T12:44:00Z,500000,775000,"Same name and postal code, missing email"
+ref-2045,Marley,Diaz,marley.diaz.45@example.com,+1 (214) 555-1075,75201,Dallas,Referral,2026-05-19T12:51:00Z,475000,800000,Duplicate phone with alternate email
+paid-2046,Finley,Hayes,finley.hayes.46@mail.example,+1 303 555 1896,80202,Denver,Paid Search,2026-05-19T12:58:00Z,575000,775000,Asked for evening follow-up
+paid-2047,Harper,Wilson,harper.wilson.47@example.org,4155551920,94107,San Francisco,Paid Search,2026-05-19T13:05:00Z,1475000,1800000,
+paid-2048,Marley,Ortiz,marley.ortiz.48@example.net,303-555-1260,80202,Denver,Paid Search,2026-05-19T13:12:00Z,525000,625000,Wants school district details
+csv-2049,Hayden,Adams,hayden.adams.49@example.org,+1 214 555 1794,75201,Dallas,CSV Upload,2026-05-19T13:19:00Z,550000,875000,Relocating within 90 days
+ref-2050,Finley,Hayes,FINLEY.HAYES.46@MAIL.EXAMPLE,+1 303 555 1896,80202,Denver,Referral,2026-05-19T13:26:00Z,575000,775000,Duplicate email with alternate phone formatting
+web-2051,Sloan,Nelson, sloan.nelson.51@mail.example ,+1 704 555 1385,28202,Charlotte,Website,2026-05-19T13:33:00Z,350000,675000,
+ref-2052,Emerson,Ortiz,Emerson.Ortiz.52@EXAMPLE.NET,(213) 555-1563,90012,Los Angeles,Referral,2026-05-19T13:40:00Z,875000,1075000,Interested in condos
+web-2053,Tatum,Hayes,tatum.hayes.53@mail.example,+1 503 555 1435,97205,Portland,Website,2026-05-19T13:47:00Z,625000,925000,Relocating within 90 days
+paid-2054,Reese,Price,reese.price.54@example.com,+1 619 555 1970,92101,San Diego,Paid Search,2026-05-19T13:54:00Z,750000,900000,Prefers text messages
+csv-2055,Skyler,Reed,skyler.reed.55@example.net,+1 615 555 1718,37203,Nashville,CSV Upload,2026-05-19T14:01:00Z,525000,850000,Relocating within 90 days
+partner-2056,Logan,Johnson,logan.johnson.56@example.net,617.555.1438,02108,Boston,Partner API,2026-05-19T14:08:00Z,800000,1050000,Wants school district details
+open-2057,Noah,Johnson,noah.johnson.57@mail.example,619.555.1939, 92101 ,San Diego,Open House,2026-05-19T14:15:00Z,725000,825000,Prefers text messages
+ref-2058,Tatum,Wilson,tatum.wilson.58@example.org,,97205,Portland,Referral,2026-05-19T14:22:00Z,625000,900000,Relocating within 90 days
+paid-2059,Quinn,Lopez,quinn.lopez.59@mail.example,+1 602 555 1038,85004,Phoenix,Paid Search,2026-05-19T14:29:00Z,400000,550000,Relocating within 90 days
+paid-2060,Skyler,Reed,SKYLER.REED.55@EXAMPLE.NET,6155551718,37203,Nashville,Paid Search,2026-05-19T14:36:00Z,525000,850000,Duplicate email with alternate phone formatting
+partner-2061,Tatum,Grant,tatum.grant.61@example.com,+1 503 555 1972,97205,Portland,Partner API,2026-05-19T14:43:00Z,625000,825000,Asked for evening follow-up
+web-2062,alex,lopez,alex.lopez.62@example.net,702-555-1264,89101,Las Vegas,Website,2026-05-19T14:50:00Z,350000,650000,Looking near downtown
+paid-2063,Kai,Turner,kai.turner.63@example.net,+1 206 555 1664,98101,Seattle,Paid Search,2026-05-19T14:57:00Z,850000,950000,Needs fast follow-up
+ref-2064,Blair,Reed,blair.reed.64@example.com,4155551450,94107,San Francisco,Referral,2026-05-19T15:04:00Z,900000,1025000,Needs fast follow-up
+web-2065,Rowan,Miller,Rowan.Miller.65@EXAMPLE.COM,+1 214 555 1215,75201,Dallas,Website,2026-05-19T15:11:00Z,475000,750000,Relocating within 90 days
+ref-2066,Rowan,Miller,,+1 214 555 1215,75201,Dallas,Referral,2026-05-19T15:18:00Z,475000,750000,"Same name and postal code, missing email"
+ref-2067,Parker,Ibrahim,parker.ibrahim.67@example.com,646.555.1498,10001,New York,Referral,2026-05-19T15:25:00Z,1275000,1600000,Wants school district details
+csv-2068,Sloan,Diaz, sloan.diaz.68@example.net ,3035551922,80202,Denver,CSV Upload,2026-05-19T15:32:00Z,475000,725000,Relocating within 90 days
+ref-2069,Marley,Kaur,marley.kaur.69@mail.example,(213) 555-1630,90012,Los Angeles,Referral,2026-05-19T15:39:00Z,675000,800000,Looking near downtown
+open-2070,Quinn,Flores,QUINN.FLORES.38@EXAMPLE.COM,+1 (512) 555-1383, 78701 ,Austin,Open House,2026-05-19T15:46:00Z,525000,850000,Duplicate email with alternate phone formatting
+csv-2071,Parker,Carter,parker.carter.71@example.net,+1 (619) 555-1333,92101,San Diego,CSV Upload,2026-05-19T15:53:00Z,800000,1125000,Looking near downtown
+ref-2072,Kai,Grant,kai.grant.72@example.org,(615) 555-1277,37203,Nashville,Referral,2026-05-19T16:00:00Z,500000,800000,Asked for evening follow-up
+partner-2073,Rowan,Singh,rowan.singh.73@mail.example,+1 (602) 555-1757,85004,Phoenix,Partner API,2026-05-19T16:07:00Z,475000,675000,Prefers text messages
+open-2074,Skyler,Nelson,,+1 305 555 1004,33130,Miami,Open House,2026-05-19T16:14:00Z,575000,825000,Needs fast follow-up
+partner-2075,Harper,Wilson,harper.wilson.75@example.net,4155551920,94107,San Francisco,Partner API,2026-05-19T16:21:00Z,1475000,1800000,Duplicate phone with alternate email
+partner-2076,Skyler,Reed,skyler.reed.76@example.com,213-555-1342, 90012 ,Los Angeles,Partner API,2026-05-19T16:28:00Z,925000,1100000,Wants school district details
+open-2077,Rowan,Turner,rowan.turner.77@mail.example,5035551600,97205,Portland,Open House,2026-05-19T16:35:00Z,550000,725000,Wants school district details
+open-2078,Harper,Singh,Harper.Singh.78@MAIL.EXAMPLE,(206) 555-1021,98101,Seattle,Open House,2026-05-19T16:42:00Z,1075000,1300000,Prefers text messages
+open-2079,Tatum,Carter,tatum.carter.79@example.net,503-555-1544,97205,Portland,Open House,2026-05-19T16:49:00Z,525000,850000,Relocating within 90 days
+paid-2080,Logan,Johnson,LOGAN.JOHNSON.56@EXAMPLE.NET,+1 (617) 555-1438,02108,Boston,Paid Search,2026-05-19T16:56:00Z,800000,1050000,Duplicate email with alternate phone formatting
+paid-2081,Dakota,Flores,dakota.flores.81@mail.example,+1 (312) 555-1795,60601,Chicago,Paid Search,2026-05-19T17:03:00Z,550000,800000,Needs fast follow-up
+open-2082,Sloan,Reed,sloan.reed.82@mail.example,not-a-phone,28202,Charlotte,Open House,2026-05-19T17:10:00Z,400000,525000,Wants school district details
+web-2083,Harper,Kaur,harper.kaur.83@example.org,4155551610,94107,San Francisco,Website,2026-05-19T17:17:00Z,1100000,1250000,Needs fast follow-up
+csv-2084,Alex,Flores,alex.flores.84@example.com,+1 214 555 1139,75201,Dallas,CSV Upload,2026-05-19T17:24:00Z,400000,725000,Prefers text messages
+partner-2085,Cameron,Singh, cameron.singh.85@mail.example ,213.555.1722,90012,Los Angeles,Partner API,2026-05-19T17:31:00Z,950000,1075000,Prefers text messages
+ref-2086,Marley,Ibrahim,marley.ibrahim.86@mail.example,(602) 555-1050,,Phoenix,Referral,2026-05-19T17:38:00Z,375000,575000,Prefers text messages
+ref-2087,Skyler,Evans,skyler.evans.87@mail.example,,75201,Dallas,Referral,2026-05-19T17:45:00Z,500000,825000,Needs fast follow-up
+paid-2088,Skyler,Nelson,,+1 305 555 1004,33130,Miami,Paid Search,2026-05-19T17:52:00Z,575000,825000,"Same name and postal code, missing email"
+ref-2089,Noah,Bennett,noah.bennett.89@example.net,6195551238,92101,San Diego,Referral,2026-05-19T17:59:00Z,675000,975000,Needs fast follow-up
+ref-2090,Quinn,Lopez,QUINN.LOPEZ.59@MAIL.EXAMPLE,602.555.1038,85004,Phoenix,Referral,2026-05-19T18:06:00Z,400000,550000,Duplicate email with alternate phone formatting
+ref-2091,Harper,Lopez,Harper.Lopez.91@EXAMPLE.ORG,(619) 555-1397,92101,San Diego,Referral,2026-05-19T18:13:00Z,750000,975000,Prefers text messages
+open-2092,Reese,Grant,reese.grant.92@example.org,+1 615 555 1694,37203,Nashville,Open House,2026-05-19T18:20:00Z,525000,700000,Needs fast follow-up
+partner-2093,rowan,bennett,rowan.bennett.93@example.org,3055551311,33130,Miami,Partner API,2026-05-19T18:27:00Z,675000,950000,Interested in condos
+partner-2094,Harper,Turner,harper.turner.94@example.net,+1 305 555 1871,33130,Miami,Partner API,2026-05-19T18:34:00Z,650000,950000,Looking near downtown
+csv-2095,Sawyer,Diaz,sawyer.diaz.95@mail.example,6195551179, 92101 ,San Diego,CSV Upload,2026-05-19T18:41:00Z,675000,825000,Asked for evening follow-up
+open-2096,Alex,Singh,alex.singh.96@example.com,206.555.1439,98101,Seattle,Open House,2026-05-19T18:48:00Z,825000,1050000,Needs fast follow-up
+ref-2097,Blair,Carter,blair.carter.97@example.org,+1 (214) 555-1595,75201,Dallas,Referral,2026-05-19T18:55:00Z,450000,575000,Needs fast follow-up
+csv-2098,Sawyer,Reed,sawyer.reed.98@example.org,(312) 555-1290,60601,Chicago,CSV Upload,2026-05-19T19:02:00Z,650000,950000,Wants school district details
+partner-2099,Emerson,Grant,emerson.grant.99@example.com,303-555-1015,80202,Denver,Partner API,2026-05-19T19:09:00Z,525000,650000,Interested in condos
+partner-2100,Alex,Singh,ALEX.SINGH.96@EXAMPLE.COM,206-555-1439,98101,Seattle,Partner API,2026-05-19T19:16:00Z,825000,1050000,Duplicate email with alternate phone formatting
+web-2101,Sloan,Ibrahim,sloan.ibrahim.101@example.net,312.555.1435,60601,Chicago,Website,2026-05-19T19:23:00Z,725000,900000,Relocating within 90 days
+partner-2102,Dakota,Wilson, dakota.wilson.102@mail.example ,312.555.1509,60601,Chicago,Partner API,2026-05-19T19:30:00Z,675000,925000,Asked for evening follow-up
+partner-2103,Noah,Bennett,noah.bennett.103@example.org,(415) 555-1881,94107,San Francisco,Partner API,2026-05-19T19:37:00Z,1300000,1550000,
+web-2104,Cameron,Price,Cameron.Price.104@EXAMPLE.ORG,+1 702 555 1516,89101,Las Vegas,Website,2026-05-19T19:44:00Z,450000,750000,
+ref-2105,Noah,Adams,noah.adams.105@example.com,+1 (602) 555-1452,,Phoenix,Referral,2026-05-19T19:51:00Z,400000,625000,Duplicate phone with alternate email
+web-2106,Parker,Bennett,parker.bennett.106@example.net,+1 602 555 1252,85004,Phoenix,Website,2026-05-19T19:58:00Z,500000,800000,Wants school district details
+web-2107,Finley,Reed,finley.reed.107@example.org,214-555-1786,75201,Dallas,Website,2026-05-19T20:05:00Z,525000,725000,Looking near downtown
+paid-2108,Rowan,Miller,rowan.miller.108@example.net,6175551474,02108,Boston,Paid Search,2026-05-19T20:12:00Z,775000,1050000,Needs fast follow-up
+partner-2109,Blair,Evans,blair.evans.109@example.org,704.555.1728,28202,Charlotte,Partner API,2026-05-19T20:19:00Z,375000,625000,Looking near downtown
+open-2110,Finley,Evans,FINLEY.EVANS.41@EXAMPLE.ORG,303.555.0100,94107,San Francisco,Open House,2026-05-19T20:26:00Z,1050000,1200000,Duplicate email with alternate phone formatting
+partner-2111,Hayden,Grant,,+1 512 555 1407,78701,Austin,Partner API,2026-05-19T20:33:00Z,425000,600000,Interested in condos
+csv-2112,Sawyer,Bennett,sawyer.bennett.112@example.org,213.555.1651,90012,Los Angeles,CSV Upload,2026-05-19T20:40:00Z,750000,1025000,Wants school district details
+web-2113,Skyler,Bennett,skyler.bennett.113@example.org,619-555-1194,92101,San Diego,Website,2026-05-19T20:47:00Z,775000,900000,Asked for evening follow-up
+open-2114,Finley,Ortiz,finley.ortiz.114@mail.example,+1 (415) 555-1552, 94107 ,San Francisco,Open House,2026-05-19T20:54:00Z,1125000,1300000,Needs fast follow-up
+ref-2115,Quinn,Miller,quinn.miller.115@example.net,+1 303 555 1729,80202,Denver,Referral,2026-05-19T21:01:00Z,600000,850000,
+open-2116,Harper,Adams,harper.adams.116@example.net,,94107,San Francisco,Open House,2026-05-19T21:08:00Z,1050000,1200000,Asked for evening follow-up
+web-2117,Finley,Ortiz,Finley.Ortiz.117@EXAMPLE.COM,+1 (602) 555-1516,85004,Phoenix,Website,2026-05-19T21:15:00Z,450000,650000,
+open-2118,Emerson,Reed,emerson.reed.118@example.com,(702) 555-1358,89101,Las Vegas,Open House,2026-05-19T21:22:00Z,350000,650000,Prefers text messages
+csv-2119,Finley,Ortiz, finley.ortiz.119@mail.example ,+1 702 555 1034,89101,Las Vegas,CSV Upload,2026-05-19T21:29:00Z,400000,675000,Asked for evening follow-up
+web-2120,Sloan,Reed,SLOAN.REED.82@MAIL.EXAMPLE,303.555.0100,28202,Charlotte,Website,2026-05-19T21:36:00Z,400000,525000,Duplicate email with alternate phone formatting
+web-2121,Parker,Wilson,parker.wilson.121@example.org,+1 (415) 555-1079,94107,San Francisco,Website,2026-05-19T21:43:00Z,1150000,1325000,Asked for evening follow-up
+open-2122,Quinn,Ibrahim,quinn.ibrahim.122@mail.example,+1 (214) 555-1168,75201,Dallas,Open House,2026-05-19T21:50:00Z,375000,575000,Wants school district details
+paid-2123,Dakota,Flores,dakota.flores.123@example.org,not-a-phone,89101,Las Vegas,Paid Search,2026-05-19T21:57:00Z,425000,750000,Wants school district details
+partner-2124,sloan,ortiz,sloan.ortiz.124@example.org,503-555-1714,97205,Portland,Partner API,2026-05-19T22:04:00Z,475000,725000,Asked for evening follow-up
+partner-2125,Tatum,Singh,tatum.singh.125@example.net,7025551422,89101,Las Vegas,Partner API,2026-05-19T22:11:00Z,400000,600000,Looking near downtown
+web-2126,Sloan,Ibrahim,sloan.ibrahim.126@mail.example,+1 617 555 1527,02108,Boston,Website,2026-05-19T22:18:00Z,750000,975000,Looking near downtown
+open-2127,Sloan,Kaur,sloan.kaur.127@example.org,312.555.1834,60601,Chicago,Open House,2026-05-19T22:25:00Z,500000,725000,Interested in condos
+partner-2128,Kai,Grant,kai.grant.128@example.com,+1 (619) 555-1994,92101,San Diego,Partner API,2026-05-19T22:32:00Z,800000,925000,
+ref-2129,Finley,Hayes,finley.hayes.129@example.com,305-555-1499,,Miami,Referral,2026-05-19T22:39:00Z,725000,900000,
+csv-2130,Skyler,Reed,SKYLER.REED.76@EXAMPLE.COM,213.555.1342, 90012 ,Los Angeles,CSV Upload,2026-05-19T22:46:00Z,925000,1100000,Duplicate email with alternate phone formatting
+open-2131,Sawyer,Hayes,sawyer.hayes.131@example.org,617-555-1451,02108,Boston,Open House,2026-05-19T22:53:00Z,875000,1150000,Looking near downtown
+ref-2132,Harper,Kaur,,4155551610,94107,San Francisco,Referral,2026-05-19T23:00:00Z,1100000,1250000,"Same name and postal code, missing email"
+csv-2133,Sloan,Grant,sloan.grant.133@example.org,213.555.1369, 90012 ,Los Angeles,CSV Upload,2026-05-19T23:07:00Z,650000,800000,Wants school district details
+web-2134,Finley,Turner,finley.turner.134@example.com,+1 (617) 555-1582,02108,Boston,Website,2026-05-19T23:14:00Z,725000,825000,Asked for evening follow-up
+ref-2135,Alex,Adams,alex.adams.135@mail.example,702-555-1597,89101,Las Vegas,Referral,2026-05-19T23:21:00Z,400000,675000,Duplicate phone with alternate email
+ref-2136,Harper,Price, harper.price.136@example.net ,(503) 555-1354,97205,Portland,Referral,2026-05-19T23:28:00Z,575000,675000,Interested in condos
+csv-2137,Sawyer,Flores,sawyer.flores.137@example.com,(646) 555-1575,10001,New York,CSV Upload,2026-05-19T23:35:00Z,1100000,1200000,Needs fast follow-up
+open-2138,Marley,Singh,marley.singh.138@mail.example,(646) 555-1443,10001,New York,Open House,2026-05-19T23:42:00Z,1150000,1325000,Prefers text messages
+open-2139,Tatum,Flores,tatum.flores.139@example.com,6025551730,85004,Phoenix,Open House,2026-05-19T23:49:00Z,500000,750000,Wants school district details
+csv-2140,Parker,Wilson,PARKER.WILSON.121@EXAMPLE.ORG,4155551079,94107,San Francisco,CSV Upload,2026-05-19T23:56:00Z,1150000,1325000,Duplicate email with alternate phone formatting
+partner-2141,Parker,Singh,parker.singh.141@example.com,(512) 555-1326,78701,Austin,Partner API,2026-05-20T00:03:00Z,375000,600000,Interested in condos
+web-2142,Sawyer,Wilson,sawyer.wilson.142@example.net,(214) 555-1777,75201,Dallas,Website,2026-05-20T00:10:00Z,400000,550000,
+csv-2143,Noah,Johnson,Noah.Johnson.143@MAIL.EXAMPLE,617-555-1438,02108,Boston,CSV Upload,2026-05-20T00:17:00Z,875000,1125000,Interested in condos
+csv-2144,Hayden,Evans,hayden.evans.144@example.org,+1 (602) 555-1220,85004,Phoenix,CSV Upload,2026-05-20T00:24:00Z,425000,525000,Relocating within 90 days
+csv-2145,Logan,Ibrahim,logan.ibrahim.145@example.org,,75201,Dallas,CSV Upload,2026-05-20T00:31:00Z,550000,800000,Asked for evening follow-up
+csv-2146,Reese,Turner,reese.turner.146@example.com,305.555.1872,33130,Miami,CSV Upload,2026-05-20T00:38:00Z,725000,875000,Relocating within 90 days
+partner-2147,Parker,Turner,parker.turner.147@example.org,+1 (213) 555-1399,90012,Los Angeles,Partner API,2026-05-20T00:45:00Z,650000,875000,Looking near downtown
+partner-2148,Sloan,Lopez,,646-555-1620,10001,New York,Partner API,2026-05-20T00:52:00Z,1050000,1275000,Asked for evening follow-up
+paid-2149,Finley,Ibrahim,finley.ibrahim.149@example.org,6025551009,85004,Phoenix,Paid Search,2026-05-20T00:59:00Z,500000,800000,
+open-2150,Hayden,Evans,HAYDEN.EVANS.144@EXAMPLE.ORG,6025551220,85004,Phoenix,Open House,2026-05-20T01:06:00Z,425000,525000,Duplicate email with alternate phone formatting
+partner-2151,Alex,Evans,alex.evans.151@mail.example,+1 704 555 1800,28202,Charlotte,Partner API,2026-05-20T01:13:00Z,325000,500000,Asked for evening follow-up
+open-2152,Dakota,Hayes,dakota.hayes.152@example.com,+1 (214) 555-1656, 75201 ,Dallas,Open House,2026-05-20T01:20:00Z,400000,650000,Prefers text messages
+ref-2153,Harper,Hayes, harper.hayes.153@example.net ,704.555.1855,28202,Charlotte,Referral,2026-05-20T01:27:00Z,375000,475000,Asked for evening follow-up
+paid-2154,rowan,bennett,,3055551311,33130,Miami,Paid Search,2026-05-20T01:34:00Z,675000,950000,"Same name and postal code, missing email"
+partner-2155,skyler,kaur,skyler.kaur.155@example.org,503-555-1969,97205,Portland,Partner API,2026-05-20T01:41:00Z,475000,650000,Asked for evening follow-up
+web-2156,Emerson,Singh,Emerson.Singh.156@EXAMPLE.NET,+1 702 555 1037,89101,Las Vegas,Website,2026-05-20T01:48:00Z,450000,625000,Prefers text messages
+ref-2157,Sloan,Diaz,sloan.diaz.157@example.com,305-555-1667,33130,Miami,Referral,2026-05-20T01:55:00Z,550000,725000,Needs fast follow-up
+web-2158,Finley,Turner,finley.turner.158@example.net,(646) 555-1733,10001,New York,Website,2026-05-20T02:02:00Z,1300000,1575000,Asked for evening follow-up
+partner-2159,Reese,Nelson,reese.nelson.159@example.net,+1 (305) 555-1130,33130,Miami,Partner API,2026-05-20T02:09:00Z,775000,1100000,
+paid-2160,alex,lopez,ALEX.LOPEZ.62@EXAMPLE.NET,7025551264,89101,Las Vegas,Paid Search,2026-05-20T02:16:00Z,350000,650000,Duplicate email with alternate phone formatting
+csv-2161,Finley,Carter,finley.carter.161@example.net,312-555-1417,60601,Chicago,CSV Upload,2026-05-20T02:23:00Z,475000,750000,Wants school district details
+open-2162,Kai,Reed,kai.reed.162@mail.example,(303) 555-1820,80202,Denver,Open House,2026-05-20T02:30:00Z,600000,750000,Needs fast follow-up
+open-2163,Sawyer,Ibrahim,sawyer.ibrahim.163@example.org,602.555.1480,85004,Phoenix,Open House,2026-05-20T02:37:00Z,375000,600000,Prefers text messages
+csv-2164,Kai,Hayes,kai.hayes.164@example.net,not-a-phone,10001,New York,CSV Upload,2026-05-20T02:44:00Z,1150000,1275000,Relocating within 90 days
+paid-2165,Parker,Carter,parker.carter.165@example.org,+1 (619) 555-1333,92101,San Diego,Paid Search,2026-05-20T02:51:00Z,800000,1125000,Duplicate phone with alternate email
+open-2166,Cameron,Flores,cameron.flores.166@example.net,+1 (704) 555-1276,28202,Charlotte,Open House,2026-05-20T02:58:00Z,325000,425000,Wants school district details
+ref-2167,Reese,Singh,reese.singh.167@example.com,+1 415 555 1833,94107,San Francisco,Referral,2026-05-20T03:05:00Z,1050000,1350000,
+ref-2168,Parker,Turner,parker.turner.168@mail.example,(213) 555-1326,90012,Los Angeles,Referral,2026-05-20T03:12:00Z,675000,925000,Asked for evening follow-up
+web-2169,Tatum,Johnson,Tatum.Johnson.169@MAIL.EXAMPLE,503.555.1130,97205,Portland,Website,2026-05-20T03:19:00Z,475000,775000,
+paid-2170,Rowan,Hayes,ROWAN.HAYES.36@EXAMPLE.COM,702.555.1437,89101,Las Vegas,Paid Search,2026-05-20T03:26:00Z,475000,650000,Duplicate email with alternate phone formatting
+open-2171,Finley,Adams,finley.adams.171@example.net,(415) 555-1852, 94107 ,San Francisco,Open House,2026-05-20T03:33:00Z,1275000,1500000,
+open-2172,Tatum,Price,tatum.price.172@mail.example,+1 415 555 1677,,San Francisco,Open House,2026-05-20T03:40:00Z,1200000,1400000,Needs fast follow-up
+csv-2173,Alex,Evans,alex.evans.173@mail.example,+1 (602) 555-1755,85004,Phoenix,CSV Upload,2026-05-20T03:47:00Z,425000,675000,Interested in condos
+ref-2174,Dakota,Nelson,dakota.nelson.174@example.com,,33130,Miami,Referral,2026-05-20T03:54:00Z,575000,675000,Relocating within 90 days
+partner-2175,Emerson,Ortiz,emerson.ortiz.175@mail.example,(702) 555-1521,89101,Las Vegas,Partner API,2026-05-20T04:01:00Z,425000,700000,
+ref-2176,Sawyer,Bennett,,213.555.1651,90012,Los Angeles,Referral,2026-05-20T04:08:00Z,750000,1025000,"Same name and postal code, missing email"
+partner-2177,Reese,Bennett,reese.bennett.177@example.net,5125551716,78701,Austin,Partner API,2026-05-20T04:15:00Z,425000,600000,Asked for evening follow-up
+ref-2178,Kai,Price,kai.price.178@example.net,213.555.1446,90012,Los Angeles,Referral,2026-05-20T04:22:00Z,875000,1000000,Looking near downtown
+web-2179,Sawyer,Nelson,sawyer.nelson.179@example.net,+1 (646) 555-1667,10001,New York,Website,2026-05-20T04:29:00Z,975000,1125000,Looking near downtown
+web-2180,Sloan,Lopez,,(646) 555-1620,10001,New York,Website,2026-05-20T04:36:00Z,1050000,1275000,Duplicate email with alternate phone formatting
+csv-2181,Parker,Reed,parker.reed.181@example.org,206-555-1912,98101,Seattle,CSV Upload,2026-05-20T04:43:00Z,775000,950000,Relocating within 90 days
+csv-2182,Sawyer,Flores,Sawyer.Flores.182@EXAMPLE.NET,646-555-1965,10001,New York,CSV Upload,2026-05-20T04:50:00Z,1000000,1150000,Interested in condos
+paid-2183,Reese,Nelson,reese.nelson.183@example.org,(617) 555-1738,02108,Boston,Paid Search,2026-05-20T04:57:00Z,975000,1100000,
+ref-2184,Tatum,Price,tatum.price.184@mail.example,(214) 555-1275,75201,Dallas,Referral,2026-05-20T05:04:00Z,500000,700000,Looking near downtown
+csv-2185,Emerson,Singh,,(312) 555-1795,60601,Chicago,CSV Upload,2026-05-20T05:11:00Z,600000,925000,Looking near downtown
+partner-2186,rowan,nelson,rowan.nelson.186@example.org,503.555.1269,97205,Portland,Partner API,2026-05-20T05:18:00Z,575000,725000,
+web-2187,Dakota,Miller, dakota.miller.187@example.org ,2145551872,75201,Dallas,Website,2026-05-20T05:25:00Z,475000,575000,Asked for evening follow-up
+web-2188,Skyler,Reed,skyler.reed.188@example.com,213.555.1600,90012,Los Angeles,Website,2026-05-20T05:32:00Z,700000,900000,Asked for evening follow-up
+open-2189,Emerson,Reed,emerson.reed.189@example.org,3125551007,60601,Chicago,Open House,2026-05-20T05:39:00Z,675000,900000,Needs fast follow-up
+ref-2190,Alex,Adams,ALEX.ADAMS.21@EXAMPLE.NET,7025551597,89101,Las Vegas,Referral,2026-05-20T05:46:00Z,400000,675000,Duplicate email with alternate phone formatting
+partner-2191,Kai,Nelson,kai.nelson.191@mail.example,704-555-1641,28202,Charlotte,Partner API,2026-05-20T05:53:00Z,425000,525000,Needs fast follow-up
+partner-2192,Sloan,Ortiz,sloan.ortiz.192@example.net,702-555-1053,89101,Las Vegas,Partner API,2026-05-20T06:00:00Z,375000,600000,Looking near downtown
+csv-2193,Kai,Hayes,kai.hayes.193@example.net,+1 (303) 555-1832,80202,Denver,CSV Upload,2026-05-20T06:07:00Z,575000,900000,Prefers text messages
+open-2194,Hayden,Johnson,hayden.johnson.194@example.com,(602) 555-1100,85004,Phoenix,Open House,2026-05-20T06:14:00Z,400000,600000,Interested in condos
+partner-2195,Emerson,Johnson,emerson.johnson.195@example.net,2145551269,75201,Dallas,Partner API,2026-05-20T06:21:00Z,400000,575000,Duplicate phone with alternate email
+open-2196,Sawyer,Ortiz,sawyer.ortiz.196@example.net,+1 (503) 555-1501,97205,Portland,Open House,2026-05-20T06:28:00Z,525000,675000,Wants school district details
+ref-2197,Finley,Adams,finley.adams.197@example.net,646.555.1518,10001,New York,Referral,2026-05-20T06:35:00Z,1200000,1325000,Needs fast follow-up
+paid-2198,sloan,ortiz,,503-555-1714,97205,Portland,Paid Search,2026-05-20T06:42:00Z,475000,725000,"Same name and postal code, missing email"
+web-2199,Noah,Price,noah.price.199@mail.example,+1 (646) 555-1098,10001,New York,Website,2026-05-20T06:49:00Z,1150000,1350000,Looking near downtown
+paid-2200,Tatum,Grant,TATUM.GRANT.61@EXAMPLE.COM,5035551972,97205,Portland,Paid Search,2026-05-20T06:56:00Z,625000,825000,Duplicate email with alternate phone formatting
+paid-2201,Noah,Reed,noah.reed.201@example.net,303-555-1771,80202,Denver,Paid Search,2026-05-20T07:03:00Z,475000,750000,Looking near downtown
+web-2202,Dakota,Nelson,dakota.nelson.202@example.org,+1 (646) 555-1932,10001,New York,Website,2026-05-20T07:10:00Z,1100000,1225000,Relocating within 90 days
+ref-2203,Harper,Wilson,harper.wilson.203@example.net,,92101,San Diego,Referral,2026-05-20T07:17:00Z,700000,950000,Asked for evening follow-up
+csv-2204,Quinn,Johnson, quinn.johnson.204@mail.example ,+1 (702) 555-1706,89101,Las Vegas,CSV Upload,2026-05-20T07:24:00Z,400000,700000,Needs fast follow-up
+csv-2205,Skyler,Flores,skyler.flores.205@example.com,not-a-phone,85004,Phoenix,CSV Upload,2026-05-20T07:31:00Z,475000,650000,Interested in condos
+partner-2206,Sloan,Hayes,sloan.hayes.206@example.net,503-555-1418,97205,Portland,Partner API,2026-05-20T07:38:00Z,600000,775000,Wants school district details
+open-2207,Dakota,Nelson,dakota.nelson.207@mail.example,+1 (512) 555-1821,78701,Austin,Open House,2026-05-20T07:45:00Z,500000,600000,Interested in condos
+partner-2208,Logan,Kaur,Logan.Kaur.208@EXAMPLE.NET,305.555.1148,33130,Miami,Partner API,2026-05-20T07:52:00Z,600000,900000,Looking near downtown
+paid-2209,Noah,Diaz,noah.diaz.209@example.com,3055551149, 33130 ,Miami,Paid Search,2026-05-20T07:59:00Z,650000,900000,Asked for evening follow-up
+paid-2210,Sawyer,Hayes,SAWYER.HAYES.131@EXAMPLE.ORG,617-555-1451,02108,Boston,Paid Search,2026-05-20T08:06:00Z,875000,1150000,Duplicate email with alternate phone formatting
+csv-2211,Logan,Reed,logan.reed.211@mail.example,+1 213 555 1708,90012,Los Angeles,CSV Upload,2026-05-20T08:13:00Z,675000,775000,Wants school district details
+ref-2212,Emerson,Turner,emerson.turner.212@mail.example,617.555.1193,02108,Boston,Referral,2026-05-20T08:20:00Z,850000,1150000,Looking near downtown
+ref-2213,Sawyer,Ortiz,sawyer.ortiz.213@example.com,213.555.1409,90012,Los Angeles,Referral,2026-05-20T08:27:00Z,800000,1125000,Interested in condos
+partner-2214,Rowan,Bennett,rowan.bennett.214@mail.example,+1 (704) 555-1454,28202,Charlotte,Partner API,2026-05-20T08:34:00Z,450000,675000,Wants school district details
+ref-2215,Kai,Kaur,kai.kaur.215@example.org,617-555-1749,,Boston,Referral,2026-05-20T08:41:00Z,800000,1100000,Looking near downtown
+csv-2216,Marley,Hayes,marley.hayes.216@example.net,415-555-1125,94107,San Francisco,CSV Upload,2026-05-20T08:48:00Z,1225000,1450000,Interested in condos
+csv-2217,alex,ibrahim,alex.ibrahim.217@example.com,6175551935,02108,Boston,CSV Upload,2026-05-20T08:55:00Z,800000,1100000,Prefers text messages
+open-2218,Tatum,Singh,tatum.singh.218@example.org,(214) 555-1447,75201,Dallas,Open House,2026-05-20T09:02:00Z,525000,675000,Wants school district details
+paid-2219,Noah,Singh,noah.singh.219@example.org,305.555.1260,33130,Miami,Paid Search,2026-05-20T09:09:00Z,775000,975000,Looking near downtown
+csv-2220,Sloan,Ibrahim,SLOAN.IBRAHIM.126@MAIL.EXAMPLE,617-555-1527,02108,Boston,CSV Upload,2026-05-20T09:16:00Z,750000,975000,Duplicate email with alternate phone formatting
+csv-2221,Noah,Diaz,Noah.Diaz.221@EXAMPLE.ORG,+1 602 555 1903,85004,Phoenix,CSV Upload,2026-05-20T09:23:00Z,375000,650000,Prefers text messages
+csv-2222,Sloan,Turner,,+1 (303) 555-1656,80202,Denver,CSV Upload,2026-05-20T09:30:00Z,525000,750000,Relocating within 90 days
+paid-2223,Finley,Carter,finley.carter.223@example.com,2135551255,90012,Los Angeles,Paid Search,2026-05-20T09:37:00Z,800000,975000,Asked for evening follow-up
+csv-2224,Rowan,Grant,rowan.grant.224@example.com,+1 (602) 555-1895,85004,Phoenix,CSV Upload,2026-05-20T09:44:00Z,375000,475000,Wants school district details
+web-2225,Noah,Johnson,noah.johnson.225@example.com,619.555.1939, 92101 ,San Diego,Website,2026-05-20T09:51:00Z,725000,825000,Duplicate phone with alternate email
+web-2226,Finley,Ibrahim,finley.ibrahim.226@example.org,(512) 555-1316,78701,Austin,Website,2026-05-20T09:58:00Z,350000,450000,Interested in condos
+paid-2227,Quinn,Grant,quinn.grant.227@example.org,(415) 555-1076,94107,San Francisco,Paid Search,2026-05-20T10:05:00Z,1125000,1300000,Relocating within 90 days
+open-2228,Logan,Hayes,logan.hayes.228@example.org,503.555.1816, 97205 ,Portland,Open House,2026-05-20T10:12:00Z,475000,575000,Prefers text messages
+paid-2229,Cameron,Kaur,cameron.kaur.229@example.net,+1 617 555 1941,02108,Boston,Paid Search,2026-05-20T10:19:00Z,825000,950000,Relocating within 90 days
+open-2230,Hayden,Adams,HAYDEN.ADAMS.49@EXAMPLE.ORG,+1 (214) 555-1794,75201,Dallas,Open House,2026-05-20T10:26:00Z,550000,875000,Duplicate email with alternate phone formatting
+open-2231,Rowan,Bennett,rowan.bennett.231@example.net,3035551388,80202,Denver,Open House,2026-05-20T10:33:00Z,500000,600000,Looking near downtown
+csv-2232,Logan,Grant,logan.grant.232@example.net,,28202,Charlotte,CSV Upload,2026-05-20T10:40:00Z,350000,650000,Relocating within 90 days
+paid-2233,Finley,Kaur,finley.kaur.233@example.org,(704) 555-1749,28202,Charlotte,Paid Search,2026-05-20T10:47:00Z,375000,525000,Looking near downtown
+partner-2234,Parker,Johnson,Parker.Johnson.234@EXAMPLE.NET,305-555-1342,33130,Miami,Partner API,2026-05-20T10:54:00Z,675000,950000,Wants school district details
+partner-2235,Noah,Singh,noah.singh.235@example.com,503.555.1065,97205,Portland,Partner API,2026-05-20T11:01:00Z,575000,775000,Wants school district details
+partner-2236,Finley,Grant,finley.grant.236@example.net,(415) 555-1184,94107,San Francisco,Partner API,2026-05-20T11:08:00Z,1200000,1475000,Wants school district details
+csv-2237,Skyler,Hayes,skyler.hayes.237@example.com,312.555.1060,60601,Chicago,CSV Upload,2026-05-20T11:15:00Z,600000,750000,Wants school district details
+open-2238,Marley,Miller, marley.miller.238@example.net ,303.555.1016,80202,Denver,Open House,2026-05-20T11:22:00Z,450000,575000,Wants school district details
+csv-2239,Marley,Singh,marley.singh.239@mail.example,+1 (619) 555-1664,92101,San Diego,CSV Upload,2026-05-20T11:29:00Z,875000,1125000,
+web-2240,Sloan,Diaz, SLOAN.DIAZ.68@EXAMPLE.NET ,303-555-1922,80202,Denver,Website,2026-05-20T11:36:00Z,475000,725000,Duplicate email with alternate phone formatting
+paid-2241,Blair,Reed,blair.reed.241@mail.example,305.555.1886,33130,Miami,Paid Search,2026-05-20T11:43:00Z,525000,725000,Looking near downtown
+paid-2242,Sloan,Reed,,not-a-phone,28202,Charlotte,Paid Search,2026-05-20T11:50:00Z,400000,525000,"Same name and postal code, missing email"
+open-2243,Rowan,Evans,rowan.evans.243@example.org,213-555-1996,90012,Los Angeles,Open House,2026-05-20T11:57:00Z,900000,1050000,Prefers text messages
+ref-2244,Reese,Bennett,reese.bennett.244@example.com,617-555-1831,02108,Boston,Referral,2026-05-20T12:04:00Z,800000,1000000,Needs fast follow-up
+open-2245,Hayden,Kaur,hayden.kaur.245@example.com,646-555-1144,10001,New York,Open House,2026-05-20T12:11:00Z,1100000,1275000,Looking near downtown
+partner-2246,Kai,Ibrahim,kai.ibrahim.246@example.com,not-a-phone,92101,San Diego,Partner API,2026-05-20T12:18:00Z,825000,1100000,Relocating within 90 days
+partner-2247,Emerson,Adams,Emerson.Adams.247@EXAMPLE.NET,415.555.1135, 94107 ,San Francisco,Partner API,2026-05-20T12:25:00Z,1425000,1625000,
+open-2248,dakota,nelson,dakota.nelson.248@example.com,702.555.1272,89101,Las Vegas,Open House,2026-05-20T12:32:00Z,425000,725000,Relocating within 90 days
+open-2249,Parker,Ibrahim,parker.ibrahim.249@example.net,+1 (619) 555-1072,92101,San Diego,Open House,2026-05-20T12:39:00Z,700000,900000,Asked for evening follow-up
+paid-2250,Finley,Ibrahim,FINLEY.IBRAHIM.226@EXAMPLE.ORG,512-555-1316,78701,Austin,Paid Search,2026-05-20T12:46:00Z,350000,450000,Duplicate email with alternate phone formatting
+paid-2251,Quinn,Bennett,quinn.bennett.251@mail.example,305.555.1254,33130,Miami,Paid Search,2026-05-20T12:53:00Z,700000,850000,Needs fast follow-up
+ref-2252,Quinn,Reed,quinn.reed.252@example.org,+1 (602) 555-1579,85004,Phoenix,Referral,2026-05-20T13:00:00Z,425000,750000,
+open-2253,Sawyer,Kaur,sawyer.kaur.253@example.net,3125551998,60601,Chicago,Open House,2026-05-20T13:07:00Z,550000,650000,
+web-2254,Noah,Flores,noah.flores.254@mail.example,+1 646 555 1274,10001,New York,Website,2026-05-20T13:14:00Z,1325000,1600000,Interested in condos
+web-2255,Emerson,Reed,emerson.reed.255@example.com,3125551007,60601,Chicago,Website,2026-05-20T13:21:00Z,675000,900000,Duplicate phone with alternate email
+ref-2256,Parker,Bennett,parker.bennett.256@example.org,+1 615 555 1182,37203,Nashville,Referral,2026-05-20T13:28:00Z,500000,700000,Interested in condos
+csv-2257,Cameron,Turner,cameron.turner.257@example.com,+1 (415) 555-1693,94107,San Francisco,CSV Upload,2026-05-20T13:35:00Z,1250000,1400000,Needs fast follow-up
+csv-2258,Harper,Nelson,harper.nelson.258@example.net,415-555-1286,,San Francisco,CSV Upload,2026-05-20T13:42:00Z,1100000,1425000,Prefers text messages
+open-2259,Reese,Diaz,,503-555-1115,97205,Portland,Open House,2026-05-20T13:49:00Z,500000,800000,Needs fast follow-up
+open-2260,Marley,Hayes,MARLEY.HAYES.216@EXAMPLE.NET,4155551125,94107,San Francisco,Open House,2026-05-20T13:56:00Z,1225000,1450000,Duplicate email with alternate phone formatting
+ref-2261,Finley,Grant,finley.grant.261@example.org,,28202,Charlotte,Referral,2026-05-20T14:03:00Z,375000,500000,Looking near downtown
+csv-2262,Hayden,Hayes,hayden.hayes.262@example.net,2135551950,90012,Los Angeles,CSV Upload,2026-05-20T14:10:00Z,850000,1125000,Prefers text messages
+csv-2263,Marley,Ortiz,marley.ortiz.263@mail.example,646.555.1127,10001,New York,CSV Upload,2026-05-20T14:17:00Z,850000,1050000,Looking near downtown
+web-2264,Sloan,Grant,,213.555.1369, 90012 ,Los Angeles,Website,2026-05-20T14:24:00Z,650000,800000,"Same name and postal code, missing email"
+csv-2265,Rowan,Johnson,rowan.johnson.265@example.org,+1 (213) 555-1375,90012,Los Angeles,CSV Upload,2026-05-20T14:31:00Z,975000,1250000,Needs fast follow-up
+partner-2266,Harper,Johnson,harper.johnson.266@example.net,+1 (646) 555-1829, 10001 ,New York,Partner API,2026-05-20T14:38:00Z,1025000,1350000,Prefers text messages
+partner-2267,Dakota,Carter,dakota.carter.267@mail.example,312-555-1243,60601,Chicago,Partner API,2026-05-20T14:45:00Z,575000,700000,
+ref-2268,Quinn,Price,quinn.price.268@example.org,+1 704 555 1607,28202,Charlotte,Referral,2026-05-20T14:52:00Z,375000,525000,Interested in condos
+partner-2269,Logan,Wilson,logan.wilson.269@example.com,704.555.1010,28202,Charlotte,Partner API,2026-05-20T14:59:00Z,375000,500000,Prefers text messages
+partner-2270,Cameron,Price,CAMERON.PRICE.104@EXAMPLE.ORG,+1 702 555 1516,89101,Las Vegas,Partner API,2026-05-20T15:06:00Z,450000,750000,Duplicate email with alternate phone formatting
+web-2271,Rowan,Ortiz,rowan.ortiz.271@example.com,305-555-1997,33130,Miami,Website,2026-05-20T15:13:00Z,725000,1050000,
+paid-2272,Logan,Diaz, logan.diaz.272@mail.example ,602-555-1470,85004,Phoenix,Paid Search,2026-05-20T15:20:00Z,475000,575000,Asked for evening follow-up
+open-2273,Sloan,Price,Sloan.Price.273@EXAMPLE.COM,305-555-1727,33130,Miami,Open House,2026-05-20T15:27:00Z,500000,675000,Needs fast follow-up
+paid-2274,Skyler,Wilson,skyler.wilson.274@example.com,704.555.1559,28202,Charlotte,Paid Search,2026-05-20T15:34:00Z,450000,700000,Asked for evening follow-up
+partner-2275,Skyler,Miller,skyler.miller.275@example.com,(305) 555-1987,33130,Miami,Partner API,2026-05-20T15:41:00Z,575000,700000,Looking near downtown
+csv-2276,Cameron,Hayes,cameron.hayes.276@mail.example,415.555.1662,94107,San Francisco,CSV Upload,2026-05-20T15:48:00Z,1325000,1525000,Looking near downtown
+open-2277,Tatum,Flores,tatum.flores.277@mail.example,702.555.1081,89101,Las Vegas,Open House,2026-05-20T15:55:00Z,400000,525000,Needs fast follow-up
+web-2278,Sloan,Flores,sloan.flores.278@example.net,646.555.1419,10001,New York,Website,2026-05-20T16:02:00Z,1000000,1100000,Needs fast follow-up
+open-2279,parker,bennett,parker.bennett.279@example.net,702-555-1572,89101,Las Vegas,Open House,2026-05-20T16:09:00Z,350000,525000,Interested in condos
+web-2280,Reese,Bennett,REESE.BENNETT.177@EXAMPLE.NET,512-555-1716,78701,Austin,Website,2026-05-20T16:16:00Z,425000,600000,Duplicate email with alternate phone formatting
+ref-2281,Dakota,Ortiz,dakota.ortiz.281@example.com,+1 (702) 555-1191,89101,Las Vegas,Referral,2026-05-20T16:23:00Z,350000,450000,Wants school district details
+ref-2282,Hayden,Johnson,hayden.johnson.282@mail.example,3055551071,33130,Miami,Referral,2026-05-20T16:30:00Z,500000,825000,
+web-2283,Sawyer,Bennett,sawyer.bennett.283@example.com,+1 (213) 555-1623,90012,Los Angeles,Website,2026-05-20T16:37:00Z,800000,1050000,
+partner-2284,Noah,Bennett,noah.bennett.284@example.net,(617) 555-1445,02108,Boston,Partner API,2026-05-20T16:44:00Z,750000,875000,
+web-2285,Cameron,Hayes,cameron.hayes.285@example.net,415.555.1662,94107,San Francisco,Website,2026-05-20T16:51:00Z,1325000,1525000,Duplicate phone with alternate email
+web-2286,Kai,Hayes,,213.555.1988,90012,Los Angeles,Website,2026-05-20T16:58:00Z,875000,1100000,"Same name and postal code, missing email"
+open-2287,Blair,Nelson,blair.nelson.287@example.org,not-a-phone,94107,San Francisco,Open House,2026-05-20T17:05:00Z,975000,1300000,Asked for evening follow-up
+ref-2288,Kai,Ibrahim,kai.ibrahim.288@mail.example,206.555.1124,98101,Seattle,Referral,2026-05-20T17:12:00Z,1050000,1275000,Relocating within 90 days
+partner-2289,Parker,Turner, parker.turner.289@example.net ,+1 (602) 555-1322,85004,Phoenix,Partner API,2026-05-20T17:19:00Z,450000,675000,Needs fast follow-up
+web-2290,Rowan,Miller,ROWAN.MILLER.108@EXAMPLE.NET,617.555.1474,02108,Boston,Website,2026-05-20T17:26:00Z,775000,1050000,Duplicate email with alternate phone formatting
+web-2291,Harper,Reed,harper.reed.291@example.com,+1 214 555 1771,75201,Dallas,Website,2026-05-20T17:33:00Z,475000,600000,Relocating within 90 days
+web-2292,Logan,Hayes,logan.hayes.292@mail.example,305-555-1799,33130,Miami,Website,2026-05-20T17:40:00Z,625000,875000,Needs fast follow-up
+web-2293,Alex,Johnson,alex.johnson.293@example.com,+1 602 555 1628,85004,Phoenix,Website,2026-05-20T17:47:00Z,475000,625000,Relocating within 90 days
+web-2294,Noah,Singh,noah.singh.294@example.com,(312) 555-1549,60601,Chicago,Website,2026-05-20T17:54:00Z,575000,675000,
+open-2295,Cameron,Flores,cameron.flores.295@example.com,(503) 555-1093,97205,Portland,Open House,2026-05-20T18:01:00Z,500000,750000,Wants school district details
+partner-2296,Tatum,Adams,,213.555.1632,90012,Los Angeles,Partner API,2026-05-20T18:08:00Z,925000,1125000,Asked for evening follow-up
+partner-2297,Quinn,Johnson,quinn.johnson.297@example.net,+1 303 555 1056,80202,Denver,Partner API,2026-05-20T18:15:00Z,625000,950000,Wants school district details
+web-2298,Cameron,Kaur,cameron.kaur.298@example.com,602-555-1497,85004,Phoenix,Website,2026-05-20T18:22:00Z,450000,725000,Relocating within 90 days
+web-2299,Dakota,Ortiz,Dakota.Ortiz.299@EXAMPLE.ORG,+1 512 555 1355,78701,Austin,Website,2026-05-20T18:29:00Z,400000,575000,Looking near downtown
+paid-2300,Dakota,Wilson, DAKOTA.WILSON.102@MAIL.EXAMPLE ,+1 (312) 555-1509,60601,Chicago,Paid Search,2026-05-20T18:36:00Z,675000,925000,Duplicate email with alternate phone formatting
