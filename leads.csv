@@ -1,0 +1,13 @@
+external_id,first_name,last_name,email,phone,postal_code,market,source,submitted_at,budget_min,budget_max,notes
+web-1001,Avery,Stone,Avery.Stone@example.com,(303) 555-0148,80202,Denver,Website,2026-05-18T09:14:00Z,450000,650000,Looking near downtown
+web-1002,avery,stone,avery.stone@EXAMPLE.com,303-555-0148,80202,Denver,Paid Search,2026-05-18T09:22:00Z,450000,650000,Duplicate web form submitted minutes later
+partner-8831,Morgan,Lee,morgan.lee@example.net,+1 512 555 0199,78701,Austin,Partner API,2026-05-18T10:03:00Z,350000,500000,Prefers text messages
+csv-402,Riley,Patel,riley.patel@example.org,512.555.0199,78701,Austin,CSV Upload,2026-05-18T10:11:00Z,360000,510000,Same phone as Morgan but different name
+web-1005,Jordan,Kim,jordan.kim@example.com,555-0198,94107,San Francisco,Website,2026-05-18T11:45:00Z,900000,1200000,Needs fast follow-up
+web-1006,Jordan,Kim,,+1 (415) 555-0198,94107,San Francisco,Referral,2026-05-18T12:01:00Z,900000,1200000,Missing email but likely same person by name and postal code
+partner-8835,Taylor,Nguyen,taylor.nguyen@example.com,2065550177,98101,Seattle,Partner API,2026-05-18T12:30:00Z,700000,950000,
+web-1008,Sam,Rivera,sam.rivera@example.com,not-a-phone,10001,New York,Website,2026-05-18T13:05:00Z,800000,1000000,Phone value is invalid
+csv-407,Casey,Brooks,casey.brooks@example.com,646-555-0112,,New York,CSV Upload,2026-05-18T13:27:00Z,750000,950000,Missing postal code
+web-1010,Jamie,Chen,jamie.chen@example.com,+1 213 555 0166,90012,Los Angeles,Website,2026-05-18T14:02:00Z,650000,850000,Interested in condos
+partner-8840,Jamie,Chen,jamie.alt@example.com,2135550166,90012,Los Angeles,Partner API,2026-05-18T14:06:00Z,650000,850000,Same phone and postal code as Jamie
+web-1012,Drew,Garcia,drew.garcia@example.com,(602) 555-0151,85004,Phoenix,Website,2026-05-18T15:18:00Z,400000,550000,First-time buyer
