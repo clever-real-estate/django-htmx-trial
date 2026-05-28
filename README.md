@@ -2,11 +2,11 @@
 
 Welcome to Clever's full-stack coding challenge. You'll build a small but complete web application using **Python, Django, and HTMX**.
 
-The goal is to assess how you build with Django conventions, server-rendered interactivity, database-backed product behavior, and clear architectural judgment. This is intentionally not a React or single-page application exercise.
+The goal is to assess how you build with Django conventions, server-rendered interactivity, data-heavy product workflows, and clear architectural judgment. This is intentionally not a React or single-page application exercise.
 
 ## The Challenge
 
-Build a photo gallery application where authenticated users can browse and like photos without a separate API or client-side SPA.
+Build a lead intake review queue where authenticated users can import messy lead data, normalize it, identify possible duplicates, and move leads through a simple review workflow without a separate API or client-side SPA.
 
 This is designed as a half-day senior screen. We expect candidates to use modern tools, including AI assistants if they want to. The bar is therefore not "can you generate CRUD code"; the bar is whether the finished application is understandable, correct, tested, and built with good engineering judgment.
 
@@ -26,92 +26,129 @@ This is designed as a half-day senior screen. We expect candidates to use modern
 - Users who are not signed in should be redirected to sign in.
 - No sign-up flow is needed. Seed one or more users for local review.
 
-### 3. Photo Import
+### 3. Lead Import
 
-- Seed the photos from the provided `photos.csv` into your database.
-- Do not read `photos.csv` at request time.
+- Import leads from the provided `leads.csv` into your database.
+- Do not read `leads.csv` at request time.
 - Provide a repeatable import path, such as a Django management command, data migration, or documented fixture load.
-
-### 4. Photo Gallery
-
-- Display photos in a paginated "All Photos" view.
-- Each photo card should show:
-  - The photo image using the `src.medium` URL
-  - The photographer's name
-  - A link icon plus the photo's source URL
-  - A like button with the current like count
-- Use the provided SVG assets where appropriate.
-- Use the Clever brand color `#0075EB` where it fits the design.
-
-### 5. Like Functionality With HTMX
-
-- Signed-in users can like and unlike any photo.
-- Likes must update without a full page reload using HTMX.
-- Like counts must persist in the database.
-- Each user can like a photo only once.
-- Enforce the one-like-per-user rule at the database level, not only in Python code.
-
-### 6. Query and Data Quality
-
-- Avoid obvious N+1 query patterns when rendering the gallery.
-- Use model relationships and query annotations where appropriate.
+- Preserve enough raw import data to debug how each normalized lead was created.
 - Handle duplicate imports or repeated setup commands gracefully.
 
-### 7. Frontend
+### 4. Normalization
+
+Normalize imported lead data before review. At minimum:
+
+- Normalize email addresses for comparison.
+- Normalize phone numbers into a consistent format.
+- Normalize postal codes into a consistent uppercase format.
+- Preserve the original raw values for reviewer visibility.
+- Handle missing or invalid values without crashing the import.
+
+You may decide how strict the normalization should be. Explain the tradeoffs in your architecture notes.
+
+### 5. Duplicate Detection
+
+Identify possible duplicate leads using reasonable heuristics. At minimum:
+
+- Exact normalized email match should be considered a strong duplicate signal.
+- Exact normalized phone match should be considered a strong duplicate signal.
+- Same normalized name and postal code should be considered a weaker duplicate signal.
+- A lead may have zero, one, or multiple possible duplicates.
+
+You do not need to build a perfect matching system. We care more about your data model, queries, and explanation of tradeoffs than about inventing flawless fuzzy matching.
+
+### 6. Lead Review Queue
+
+- Display leads in a paginated review queue.
+- Each lead row or card should show:
+  - Name
+  - Email
+  - Phone
+  - Market
+  - Source
+  - Current status
+  - Duplicate signal, if any
+  - Most recent review note or status-change reason, if any
+- Support filtering by status and duplicate state.
+- Avoid obvious N+1 query patterns when rendering the queue.
+
+### 7. Workflow Updates With HTMX
+
+Use Django templates and HTMX to update lead workflow state without a full page reload.
+
+At minimum, reviewers must be able to:
+
+- Mark a lead as `needs_review`.
+- Mark a lead as `duplicate`.
+- Mark a lead as `qualified`.
+- Mark a lead as `rejected`.
+- Add a short reason or note when changing status.
+
+Persist status changes in the database. Keep an audit trail that records who changed the status, when they changed it, the previous status, the new status, and the optional note.
+
+### 8. Data Modeling and Constraints
+
+- Use model relationships and database constraints where appropriate.
+- Avoid relying only on Python code for data integrity.
+- Make import idempotency, duplicate matching, status history, and reviewer attribution understandable from the schema.
+- Use indexes where they materially help the review queue or duplicate checks.
+
+### 9. Frontend
 
 - Use Django templates and HTMX.
 - Do not use React, Vue, Angular, Svelte, Next.js, or a client-side SPA architecture.
 - The UI should be clean, readable, and usable on mobile and desktop.
 
-### 8. Testing
+### 10. Testing
 
 Include meaningful tests for the core behavior:
 
-- Authentication gates protected views
-- Photo import or seed behavior
-- Gallery pagination
-- Like and unlike behavior
-- Duplicate likes are prevented
-- HTMX responses update the relevant partial UI
+- Authentication gates protected views.
+- Lead import works and is repeatable.
+- Normalization handles messy input.
+- Duplicate detection catches the required duplicate signals.
+- The review queue is paginated and filterable.
+- HTMX status updates persist changes and return the relevant partial UI.
+- Status changes create audit trail entries.
 
-### 9. Architecture Notes
+### 11. Architecture Notes
 
 Include a short `ARCHITECTURE.md` or an equivalent section in your README covering:
 
-- Data model choices
-- How HTMX updates are structured
-- Query and performance considerations
-- What you tested and why
-- How you would roll this out safely in production
-- What you would monitor after release
+- Data model choices.
+- Normalization and duplicate-detection tradeoffs.
+- How HTMX updates are structured.
+- Query and performance considerations.
+- What you tested and why.
+- How you would roll this out safely in production.
+- What you would monitor after release.
 
-### 10. Submission Notes
+### 12. Submission Notes
 
 Include a final README section titled `Submission Notes`. Submissions missing this section may be considered incomplete.
 
 In that section, include:
 
-- Anything unfinished
-- Any tradeoffs you made
-- Any commands reviewers should run
-- Anything you would improve with more time
+- Anything unfinished.
+- Any tradeoffs you made.
+- Any commands reviewers should run.
+- Anything you would improve with more time.
 
-## Assets Provided
+## Data Provided
 
 | File | Purpose |
 |------|---------|
-| `photos.csv` | Photo data to seed into your database |
-| `assets/logo.svg` | Clever "Ci" logo for navigation or header use |
-| `assets/links.svg` | Link icon for each photo card |
-| `assets/star-fill.svg` | Filled star shown when a photo is liked |
-| `assets/star-line.svg` | Outline star shown when a photo is not liked |
+| `leads.csv` | Messy synthetic lead data to import, normalize, deduplicate, and review |
+
+The provided data intentionally contains casing differences, phone-number formatting differences, missing fields, invalid values, and possible duplicates. Treat those rough edges as part of the exercise.
 
 ## What We're Looking For
 
 | Area | What to demonstrate |
 |------|---------------------|
 | Django fundamentals | Idiomatic models, views, templates, URLs, forms, auth, migrations |
-| Data modeling | Relationships, constraints, import idempotency, query efficiency |
+| Data modeling | Relationships, constraints, import idempotency, duplicate signals, audit history |
+| Query quality | Pagination, filtering, annotations or prefetches where useful, no obvious N+1s |
 | HTMX integration | Server-rendered partial updates without a SPA or custom API layer |
 | Testing | Focused tests that prove core behavior and edge cases |
 | Architecture judgment | Clear tradeoffs, rollout thinking, operational awareness |
