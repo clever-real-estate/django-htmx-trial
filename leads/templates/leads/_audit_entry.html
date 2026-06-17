@@ -1,0 +1,21 @@
+{% load lead_tags %}
+<li class="py-3 space-y-1"{% if oob %} hx-swap-oob="afterbegin:#audit-list"{% endif %}>
+  <div class="flex flex-wrap items-center gap-2 text-sm">
+    <span class="inline-block rounded px-2 py-0.5 text-xs whitespace-nowrap {% status_badge_class change.from_status %}">
+      {{ change.get_from_status_display|default:"(initial)" }}
+    </span>
+    <span class="text-slate-400">→</span>
+    <span class="inline-block rounded px-2 py-0.5 text-xs whitespace-nowrap {% status_badge_class change.to_status %}">
+      {{ change.get_to_status_display }}
+    </span>
+    <span class="text-slate-500">by <strong class="text-slate-700">{{ change.changed_by.username }}</strong></span>
+    <span class="text-slate-400 text-xs ml-auto" title="{{ change.changed_at|date:'c' }}">
+      {{ change.changed_at|date:"Y-m-d H:i" }}
+    </span>
+  </div>
+  {% if change.note %}
+    <p class="text-sm text-slate-600 italic pl-1">"{{ change.note }}"</p>
+  {% else %}
+    <p class="text-xs text-slate-400 pl-1">(no note)</p>
+  {% endif %}
+</li>

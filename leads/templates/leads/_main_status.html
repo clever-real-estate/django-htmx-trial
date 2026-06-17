@@ -1,0 +1,7 @@
+{% load lead_tags %}
+<div id="lead-main-status" data-status-target class="flex flex-wrap items-start gap-3">
+  <span class="inline-block rounded px-3 py-1 text-sm whitespace-nowrap {% status_badge_class lead.status %}">
+    {{ lead.get_status_display }}
+  </span>
+  {% include "leads/_change_status_form.html" with lead=lead partial_name="detail_main" %}
+</div>

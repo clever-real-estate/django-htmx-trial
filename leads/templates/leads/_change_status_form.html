@@ -1,0 +1,26 @@
+{# Reusable HTMX status-change form. #}
+{# Params: lead, partial_name. The swap target is the nearest ancestor with data-status-target. #}
+<form
+  hx-post="{% url 'leads:update_status' lead.id %}"
+  hx-target="closest [data-status-target]"
+  hx-swap="outerHTML"
+  class="flex flex-col gap-1 w-[12rem]"
+>
+  {% csrf_token %}
+  <input type="hidden" name="partial" value="{{ partial_name }}">
+  <div class="flex gap-1">
+    <select name="to_status" class="border border-slate-300 rounded px-1 py-0.5 text-xs flex-1 min-w-0">
+      <option value="needs_review" {% if lead.status == "needs_review" %}selected{% endif %}>Needs review</option>
+      <option value="duplicate" {% if lead.status == "duplicate" %}selected{% endif %}>Duplicate</option>
+      <option value="qualified" {% if lead.status == "qualified" %}selected{% endif %}>Qualified</option>
+      <option value="rejected" {% if lead.status == "rejected" %}selected{% endif %}>Rejected</option>
+    </select>
+    <button type="submit" class="bg-slate-900 text-white text-xs rounded px-2 whitespace-nowrap">Save</button>
+  </div>
+  <input
+    name="note"
+    type="text"
+    placeholder="Reason (optional)"
+    class="border border-slate-200 rounded px-1 py-0.5 text-xs"
+  >
+</form>

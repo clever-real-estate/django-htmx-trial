@@ -1,0 +1,7 @@
+{% load lead_tags %}
+<div id="dup-status-{{ lead.id }}" data-status-target class="ml-auto flex items-start gap-2">
+  <span class="inline-block rounded px-2 py-0.5 text-xs whitespace-nowrap {% status_badge_class lead.status %}">
+    {{ lead.get_status_display }}
+  </span>
+  {% include "leads/_change_status_form.html" with lead=lead partial_name="detail_dupe" %}
+</div>

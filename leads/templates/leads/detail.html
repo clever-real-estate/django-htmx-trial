@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% load lead_tags %}
+{% block title %}{{ lead.raw.first_name }} {{ lead.raw.last_name }} — {{ lead.raw.external_id }}{% endblock %}
+
+{% block content %}
+<section class="space-y-6">
+  <nav class="text-sm">
+    <a href="{% url 'leads:queue' %}" class="text-slate-500 hover:text-slate-900 underline">← Back to queue</a>
+  </nav>
+
+  <header class="flex flex-wrap items-start justify-between gap-3">
+    <div>
+      <h1 class="text-2xl font-semibold">{{ lead.raw.first_name }} {{ lead.raw.last_name }}</h1>
+      <p class="text-sm text-slate-500 font-mono">{{ lead.raw.external_id }}</p>
+    </div>
+    {% include "leads/_main_status.html" with lead=lead %}
+  </header>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <section class="bg-white border border-slate-200 rounded p-4 space-y-2">
+      <h2 class="font-semibold text-slate-700 text-sm uppercase tracking-wide">Raw values</h2>
+      <dl class="grid grid-cols-3 gap-x-3 gap-y-2 text-sm">
+        <dt class="text-slate-500">Email</dt>
+        <dd class="col-span-2 break-all">{{ lead.raw.email|default:"—" }}</dd>
+        <dt class="text-slate-500">Phone</dt>
+        <dd class="col-span-2">{{ lead.raw.phone|default:"—" }}</dd>
+        <dt class="text-slate-500">Postal</dt>
+        <dd class="col-span-2">{{ lead.raw.postal_code|default:"—" }}</dd>
+        <dt class="text-slate-500">Market</dt>
+        <dd class="col-span-2">{{ lead.raw.market|default:"—" }}</dd>
+        <dt class="text-slate-500">Source</dt>
+        <dd class="col-span-2">{{ lead.raw.source|default:"—" }}</dd>
+        <dt class="text-slate-500">Submitted</dt>
+        <dd class="col-span-2 font-mono text-xs">{{ lead.raw.submitted_at|default:"—" }}</dd>
+        <dt class="text-slate-500">Budget</dt>
+        <dd class="col-span-2">{{ lead.raw.budget_min|default:"—" }} – {{ lead.raw.budget_max|default:"—" }}</dd>
+        {% if lead.raw.notes %}
+          <dt class="text-slate-500">Notes</dt>
+          <dd class="col-span-2 italic text-slate-600">"{{ lead.raw.notes }}"</dd>
+        {% endif %}
+      </dl>
+    </section>
+
+    <section class="bg-white border border-slate-200 rounded p-4 space-y-2">
+      <h2 class="font-semibold text-slate-700 text-sm uppercase tracking-wide">Normalized values</h2>
+      <dl class="grid grid-cols-3 gap-x-3 gap-y-2 text-sm">
+        <dt class="text-slate-500">Email</dt>
+        <dd class="col-span-2 break-all">{{ lead.normalized_email|default:"—" }}</dd>
+        <dt class="text-slate-500">Phone</dt>
+        <dd class="col-span-2 font-mono">{{ lead.normalized_phone|default:"—" }}</dd>
+        <dt class="text-slate-500">Postal</dt>
+        <dd class="col-span-2 font-mono">{{ lead.normalized_postal|default:"—" }}</dd>
+        <dt class="text-slate-500">Name</dt>
+        <dd class="col-span-2">{{ lead.normalized_first_name }} {{ lead.normalized_last_name }}</dd>
+        <dt class="text-slate-500">Submitted</dt>
+        <dd class="col-span-2">{{ lead.submitted_at|default:"—" }}</dd>
+        <dt class="text-slate-500">Budget</dt>
+        <dd class="col-span-2">
+          {% if lead.budget_min %}${{ lead.budget_min }}{% else %}—{% endif %}
+          –
+          {% if lead.budget_max %}${{ lead.budget_max }}{% else %}—{% endif %}
+        </dd>
+      </dl>
+    </section>
+  </div>
+
+  <section class="bg-white border border-slate-200 rounded p-4 space-y-3">
+    <h2 class="font-semibold text-slate-700 text-sm uppercase tracking-wide">Possible duplicates</h2>
+    {% if duplicates %}
+      <ul class="divide-y divide-slate-100">
+        {% for d in duplicates %}
+          <li class="py-3 flex flex-wrap items-center gap-3">
+            {% if d.signal == "name_postal" %}
+              <span class="inline-block rounded px-2 py-0.5 text-xs bg-amber-100 text-amber-800 whitespace-nowrap">name+ZIP</span>
+            {% else %}
+              <span class="inline-block rounded px-2 py-0.5 text-xs bg-rose-100 text-rose-800 whitespace-nowrap">{{ d.signal }}</span>
+            {% endif %}
+            <a href="{% url 'leads:detail' d.other.id %}" class="text-slate-900 hover:underline">
+              {{ d.other.raw.first_name }} {{ d.other.raw.last_name }}
+            </a>
+            <span class="text-xs text-slate-500 font-mono">{{ d.other.raw.external_id }}</span>
+            {% include "leads/_dup_status.html" with lead=d.other %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="text-sm text-slate-500">No duplicates detected.</p>
+    {% endif %}
+  </section>
+
+  <section class="bg-white border border-slate-200 rounded p-4 space-y-3">
+    <h2 class="font-semibold text-slate-700 text-sm uppercase tracking-wide">Audit trail</h2>
+    {% if status_changes %}
+      <ul id="audit-list" class="divide-y divide-slate-100">
+        {% for change in status_changes %}
+          {% include "leads/_audit_entry.html" with change=change oob=False %}
+        {% endfor %}
+      </ul>
+    {% else %}
+      <ul id="audit-list" class="divide-y divide-slate-100"></ul>
+      <p id="audit-empty" class="text-sm text-slate-500">No status changes yet. Lead is at its initial state.</p>
+    {% endif %}
+  </section>
+</section>
+{% endblock %}

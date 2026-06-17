@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Review queue{% endblock %}
+
+{% block content %}
+<section class="space-y-4">
+  <header class="flex items-baseline justify-between">
+    <h1 class="text-xl font-semibold">Review queue</h1>
+    <p class="text-sm text-slate-500">{{ paginator.count }} leads</p>
+  </header>
+
+  <form method="get" class="flex flex-wrap items-center gap-3 bg-white p-3 rounded border border-slate-200">
+    <label class="flex items-center gap-2 text-sm">
+      <span class="text-slate-600">Status</span>
+      <select name="status" class="border border-slate-300 rounded px-2 py-1">
+        <option value="">All</option>
+        {% for value, label in status_choices %}
+          <option value="{{ value }}" {% if selected_status == value %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="flex items-center gap-2 text-sm">
+      <span class="text-slate-600">Duplicate</span>
+      <select name="duplicate" class="border border-slate-300 rounded px-2 py-1">
+        {% for value, label in duplicate_choices %}
+          <option value="{{ value }}" {% if selected_duplicate == value %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <button type="submit" class="bg-slate-900 text-white px-3 py-1.5 rounded text-sm">Apply</button>
+    <a href="{% url 'leads:queue' %}" class="text-sm text-slate-500 underline">Reset</a>
+  </form>
+
+  <div class="bg-white border border-slate-200 rounded overflow-x-auto">
+    <table class="w-full text-sm min-w-[48rem] md:min-w-0">
+      <thead class="bg-slate-100 text-slate-600 text-left">
+        <tr>
+          <th class="px-3 py-2 font-medium">Name</th>
+          <th class="px-3 py-2 font-medium">Email</th>
+          <th class="px-3 py-2 font-medium">Phone</th>
+          <th class="px-3 py-2 font-medium hidden md:table-cell">Market</th>
+          <th class="px-3 py-2 font-medium hidden md:table-cell">Source</th>
+          <th class="px-3 py-2 font-medium">Status</th>
+          <th class="px-3 py-2 font-medium">Duplicate</th>
+          <th class="px-3 py-2 font-medium hidden md:table-cell">Last note</th>
+          <th class="px-3 py-2 font-medium">Change</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        {% for lead in page_obj %}
+          {% include "leads/_row.html" with lead=lead %}
+        {% empty %}
+          <tr><td colspan="9" class="px-3 py-8 text-center text-slate-500">No leads match these filters.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if page_obj.has_other_pages %}
+    <nav class="flex items-center justify-between text-sm text-slate-600">
+      <div>
+        Page {{ page_obj.number }} of {{ paginator.num_pages }}
+      </div>
+      <div class="space-x-2">
+        {% if page_obj.has_previous %}
+          <a class="underline" href="?{% if selected_status %}status={{ selected_status }}&{% endif %}{% if selected_duplicate %}duplicate={{ selected_duplicate }}&{% endif %}page={{ page_obj.previous_page_number }}">Previous</a>
+        {% endif %}
+        {% if page_obj.has_next %}
+          <a class="underline" href="?{% if selected_status %}status={{ selected_status }}&{% endif %}{% if selected_duplicate %}duplicate={{ selected_duplicate }}&{% endif %}page={{ page_obj.next_page_number }}">Next</a>
+        {% endif %}
+      </div>
+    </nav>
+  {% endif %}
+</section>
+{% endblock %}

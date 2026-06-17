@@ -1,0 +1,6 @@
+{# HTMX response when status is changed from the detail-main form. #}
+{# Returns the main status block + an OOB audit entry prepended to #audit-list. #}
+{# Also removes the "no status changes yet" placeholder if present. #}
+{% include "leads/_main_status.html" with lead=lead %}
+{% include "leads/_audit_entry.html" with change=new_change oob=True %}
+<p id="audit-empty" hx-swap-oob="delete"></p>

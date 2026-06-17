@@ -1,0 +1,44 @@
+[project]
+name = "clever-lead-intake"
+version = "0.1.0"
+description = "Clever Django + HTMX trial: lead intake review queue"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.1,<6",
+    "django-htmx>=1.19",
+    "phonenumbers>=8.13",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-django>=4.9",
+    "factory-boy>=3.3",
+    "coverage[toml]>=7",
+    "ruff>=0.7",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+addopts = ["-ra", "--strict-markers"]
+testpaths = ["leads"]
+
+[tool.coverage.run]
+source = ["leads"]
+omit = ["*/migrations/*", "*/tests/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "DJ"]
+
+[tool.ruff.lint.per-file-ignores]
+"*/migrations/*" = ["E501"]
+"*/settings.py" = ["E501"]

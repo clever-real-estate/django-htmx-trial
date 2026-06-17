@@ -1,0 +1,54 @@
+{% load lead_tags %}
+<tr id="lead-row-{{ lead.id }}" data-status-target class="hover:bg-slate-50">
+  <td class="px-3 py-2 align-top">
+    <a href="{% url 'leads:detail' lead.id %}" class="font-medium text-slate-900 hover:underline">
+      {{ lead.raw.first_name }} {{ lead.raw.last_name }}
+    </a>
+    <div class="text-xs text-slate-500">{{ lead.raw.external_id }}</div>
+  </td>
+  <td class="px-3 py-2 align-top max-w-[14rem]">
+    <div class="break-all">{{ lead.raw.email|default:"—" }}</div>
+    {% if lead.normalized_email and lead.normalized_email != lead.raw.email %}
+      <div class="text-xs text-slate-400 break-all">{{ lead.normalized_email }}</div>
+    {% endif %}
+  </td>
+  <td class="px-3 py-2 align-top whitespace-nowrap">
+    <div>{{ lead.raw.phone|default:"—" }}</div>
+    {% if lead.normalized_phone %}
+      <div class="text-xs text-slate-400">{{ lead.normalized_phone }}</div>
+    {% endif %}
+  </td>
+  <td class="px-3 py-2 align-top hidden md:table-cell">{{ lead.market|default:"—" }}</td>
+  <td class="px-3 py-2 align-top hidden md:table-cell">{{ lead.source|default:"—" }}</td>
+  <td class="px-3 py-2 align-top">
+    <span class="inline-block rounded px-2 py-0.5 text-xs whitespace-nowrap {% status_badge_class lead.status %}">
+      {{ lead.get_status_display }}
+    </span>
+  </td>
+  <td class="px-3 py-2 align-top">
+    <div class="flex flex-wrap gap-1">
+      {% if lead.dup_email %}
+        <span class="inline-block rounded px-2 py-0.5 text-xs bg-rose-100 text-rose-800" title="Same normalized email as another lead">email</span>
+      {% endif %}
+      {% if lead.dup_phone %}
+        <span class="inline-block rounded px-2 py-0.5 text-xs bg-rose-100 text-rose-800" title="Same normalized phone as another lead">phone</span>
+      {% endif %}
+      {% if lead.dup_name_postal %}
+        <span class="inline-block rounded px-2 py-0.5 text-xs bg-amber-100 text-amber-800" title="Same normalized name + ZIP as another lead">name+ZIP</span>
+      {% endif %}
+      {% if not lead.dup_email and not lead.dup_phone and not lead.dup_name_postal %}
+        <span class="text-slate-400 text-xs">—</span>
+      {% endif %}
+    </div>
+  </td>
+  <td class="px-3 py-2 align-top text-slate-600 hidden md:table-cell">
+    {% if lead.latest_note %}
+      <span class="italic">"{{ lead.latest_note|truncatechars:60 }}"</span>
+    {% else %}
+      <span class="text-slate-400">—</span>
+    {% endif %}
+  </td>
+  <td class="px-3 py-2 align-top">
+    {% include "leads/_change_status_form.html" with lead=lead partial_name="queue_row" %}
+  </td>
+</tr>

@@ -11,3 +11,13 @@ db.sqlite3
 .coverage
 htmlcov/
 node_modules/
+.pytest_cache/
+.ruff_cache/
+staticfiles/
+
+# IDE
+.idea/
+.vscode/
+
+# Playwright (used only during local exploration)
+.playwright-mcp/
