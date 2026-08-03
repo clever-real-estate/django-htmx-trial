@@ -168,7 +168,7 @@ Plan for a focused half day. If you run out of time, do not hide it. Leave clear
 
 1. Do not fork this repository for your submission.
 2. Create a new private repository for your work. You may either create it from this repository as a template, or clone this repository locally and push the starter code to a new private repository.
-3. Invite `mikejaffe` and `rymccue` to the private repository.
+3. Invite `mikejaffe`,`brianCTRL` and `rymccue` to the private repository.
 4. Build your Django application in your private repository.
 5. Include setup instructions and architecture notes.
 6. Open a pull request inside your private repository for reviewers to inspect.
